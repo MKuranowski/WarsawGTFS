@@ -131,6 +131,10 @@ force_via:
     to: 170502
     via: [52.3380171, 21.1960586]
     comment: "L26, L27, L40, L44 for Kobyłka Żymirskiego - Przychodnia 02 on down Napoleona and round Ks. Marmo, not reversing at Kościół 02"
+  - from: 174701
+    to: 167501
+    via: [52.3738081, 21.2846686]
+    comment: "L36 for Lipinki Wiosenna 01 on up Klonowa, down Graniczna and along Piaskowa, not reversing at Lipinki 01 back down Klonowa and Słoneczna"
   - from: 174801
     to: 138902
     via: [52.346775, 21.228277]
