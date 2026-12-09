@@ -373,6 +373,10 @@ force_via:
     via: [52.3524105, 20.8160237]
     comment: "150/750 for Izabelin-Dziekanówek 01 round the Kolejowa roundabout, not hairpinning into the bay"
 
+  - from: 702604
+    to: 709906
+    via: [52.2464835, 21.0082922]
+    comment: "E-2 for Metro Ratusz Arsenał 06 via Senatorska, Miodowa and the Kapucyńska ramp, not Bielańska"
   - from: 707904
     to: 706703
     via: [52.23819, 21.025393]
