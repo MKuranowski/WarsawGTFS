@@ -156,6 +156,10 @@ force_via:
     to: 209701
     via: [52.2312537, 21.0663678]
     comment: "411, E-1 for Saska 01 via Brazylijska and Międzynarodowa"
+  - from: 215502
+    to: 123102
+    via: [52.2428163, 21.0426363]
+    comment: "E-1 for Metro Stadion Narodowy 02 up Sokola, not round Wybrzeże Szczecińskie and Zamoście"
   - from: 222002
     to: 222005
     via: [52.2769327, 21.1703392]
@@ -184,6 +188,10 @@ force_via:
     to: 238801
     via: [52.1691556, 21.3594996]
     comment: "720 for Pęclin Podleśna 01 round the Pęclin turning loop, not reversing at 01"
+  - from: 239902
+    to: 123102
+    via: [52.2428163, 21.0426363]
+    comment: "146, 147 for Metro Stadion Narodowy 02 up Sokola, not round Wybrzeże Szczecińskie and Zamoście"
   - from: 244351
     to: 250752
     via: [52.1627549, 21.2126619]
