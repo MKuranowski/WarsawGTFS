@@ -331,6 +331,10 @@ force_via:
     to: 513402
     via: [52.2130125, 20.7748657]
     comment: "743 for Ożarów Mazowiecki Parkowa 02 via Lipowa, not reversing at Umiastowska 01 and 02"
+  - from: 605903
+    to: 605971
+    via: [52.2925783, 20.928569]
+    comment: "103/712 for Metro Młociny 71 via Zgrupowania AK „Kampinos” and round the bus terminal, not U-turning on Wittek to Rondo Grafen"
 
   - from: 606906
     to: 610301
