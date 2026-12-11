@@ -192,6 +192,10 @@ force_via:
     to: 228301
     via: [52.2535848, 21.2306062]
     comment: "198 for Chodkiewicza 01 along Głowackiego and down Chodkiewicza, not via Akacjowa and Szarych Szeregów"
+  - from: 235802
+    to: 280201
+    via: [52.1072348, 21.2623683]
+    comment: "702 for Otwock Powstańców Warszawy 01 via Świderska and Andriollego, not reversing at Orla 02"
   - from: 238901
     to: 238801
     via: [52.1691556, 21.3594996]
