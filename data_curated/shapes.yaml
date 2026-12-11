@@ -200,6 +200,10 @@ force_via:
     to: 123102
     via: [52.2428163, 21.0426363]
     comment: "146, 147 for Metro Stadion Narodowy 02 up Sokola, not round Wybrzeże Szczecińskie and Zamoście"
+  - from: 242301
+    to: 219504
+    via: [52.1859053, 21.1434767]
+    comment: "219 for Ośrodek Szkoleniowy 04 round the Skalnicowa/Trakt Lubelski roundabout, not reversing at 04"
   - from: 244351
     to: 250752
     via: [52.1627549, 21.2126619]
