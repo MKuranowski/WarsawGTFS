@@ -59,6 +59,10 @@ force_via:
     to: 127701
     via: [52.31776, 20.951267]
     comment: "152 for Tarchomin 01 round the block via Świderska and Ćmielowska"
+  - from: 127707
+    to: 127702
+    via: [52.31776, 20.951267]
+    comment: "133 for Tarchomin 02 round the block via Świderska and Ćmielowska, not reversing at Tarchomin 07"
   - from: 127708
     to: 127709
     via: [52.3185531, 20.9522898]
