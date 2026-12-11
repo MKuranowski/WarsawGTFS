@@ -35,6 +35,10 @@ force_via:
     to: 101801
     via: [52.3151386, 20.9818937]
     comment: "126 for Ekspresowa 01 clockwise round the Polfa turning loop, not reversing at Polfa 01"
+  - from: 111601
+    to: 111501
+    via: [52.3552159, 20.9812218]
+    comment: "133, 176, N64 for Raciborska 01 round Przytulna, Henrykowska and Wyganowska, not reversing at Choszczówka 01"
   - from: 114603
     to: 114902
     via: [52.29401, 21.04852]
