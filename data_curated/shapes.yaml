@@ -35,6 +35,10 @@ force_via:
     to: 101801
     via: [52.3151386, 20.9818937]
     comment: "126 for Ekspresowa 01 clockwise round the Polfa turning loop, not reversing at Polfa 01"
+  - from: 111601
+    to: 111501
+    via: [52.3552159, 20.9812218]
+    comment: "133, 176, N64 for Raciborska 01 round Przytulna, Henrykowska and Wyganowska, not reversing at Choszczówka 01"
   - from: 114603
     to: 114902
     via: [52.29401, 21.04852]
@@ -55,6 +59,10 @@ force_via:
     to: 127701
     via: [52.31776, 20.951267]
     comment: "152 for Tarchomin 01 round the block via Świderska and Ćmielowska"
+  - from: 127707
+    to: 127702
+    via: [52.31776, 20.951267]
+    comment: "133 for Tarchomin 02 round the block via Świderska and Ćmielowska, not reversing at Tarchomin 07"
   - from: 127708
     to: 127709
     via: [52.3185531, 20.9522898]
@@ -156,6 +164,10 @@ force_via:
     to: 209701
     via: [52.2312537, 21.0663678]
     comment: "411, E-1 for Saska 01 via Brazylijska and Międzynarodowa"
+  - from: 215502
+    to: 123102
+    via: [52.2428163, 21.0426363]
+    comment: "E-1 for Metro Stadion Narodowy 02 up Sokola, not round Wybrzeże Szczecińskie and Zamoście"
   - from: 222002
     to: 222005
     via: [52.2769327, 21.1703392]
@@ -180,10 +192,22 @@ force_via:
     to: 228301
     via: [52.2535848, 21.2306062]
     comment: "198 for Chodkiewicza 01 along Głowackiego and down Chodkiewicza, not via Akacjowa and Szarych Szeregów"
+  - from: 235802
+    to: 280201
+    via: [52.1072348, 21.2623683]
+    comment: "702 for Otwock Powstańców Warszawy 01 via Świderska and Andriollego, not reversing at Orla 02"
   - from: 238901
     to: 238801
     via: [52.1691556, 21.3594996]
     comment: "720 for Pęclin Podleśna 01 round the Pęclin turning loop, not reversing at 01"
+  - from: 239902
+    to: 123102
+    via: [52.2428163, 21.0426363]
+    comment: "146, 147 for Metro Stadion Narodowy 02 up Sokola, not round Wybrzeże Szczecińskie and Zamoście"
+  - from: 242301
+    to: 219504
+    via: [52.1859053, 21.1434767]
+    comment: "219 for Ośrodek Szkoleniowy 04 round the Skalnicowa/Trakt Lubelski roundabout, not reversing at 04"
   - from: 244351
     to: 250752
     via: [52.1627549, 21.2126619]
@@ -323,6 +347,10 @@ force_via:
     to: 507306
     via: [52.245452, 20.940731]
     comment: "184 for Koło 06 via Newelska and Księcia Janusza, not back up Erazma Ciołka"
+  - from: 512001
+    to: 512101
+    via: [52.2207134, 20.9624378]
+    comment: "103 for Dw. Zachodni (Tunelowa) 01 round the roundabout at the end of Tunelowa, not reversing at 01"
   - from: 513202
     to: 513402
     via: [52.2130125, 20.7748657]
@@ -331,6 +359,10 @@ force_via:
     to: 513402
     via: [52.2130125, 20.7748657]
     comment: "743 for Ożarów Mazowiecki Parkowa 02 via Lipowa, not reversing at Umiastowska 01 and 02"
+  - from: 605903
+    to: 605971
+    via: [52.2925783, 20.928569]
+    comment: "103/712 for Metro Młociny 71 via Zgrupowania AK „Kampinos” and round the bus terminal, not U-turning on Wittek to Rondo Grafen"
 
   - from: 606906
     to: 610301
@@ -373,6 +405,10 @@ force_via:
     via: [52.3524105, 20.8160237]
     comment: "150/750 for Izabelin-Dziekanówek 01 round the Kolejowa roundabout, not hairpinning into the bay"
 
+  - from: 702604
+    to: 709906
+    via: [52.2464835, 21.0082922]
+    comment: "E-2 for Metro Ratusz Arsenał 06 via Senatorska, Miodowa and the Kapucyńska ramp, not Bielańska"
   - from: 707904
     to: 706703
     via: [52.23819, 21.025393]
