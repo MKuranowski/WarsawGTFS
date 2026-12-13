@@ -357,10 +357,6 @@ force_via:
     to: 375006
     via: [52.0394262, 20.9958087]
     comment: "L28 for Jazgarzew Główna 06 round Rondo 700-lecia Jazgarzewa, not reversing at the stop"
-  - from: 376902
-    to: 376901
-    via: [52.0217497, 21.1272711]
-    comment: "L15 for Baniocha - Centrum 01 turning in the car park off Projektowana, not reversing at Centrum 02"
   - from: 386501
     to: 386502
     via: [52.0772199, 21.0983753]
