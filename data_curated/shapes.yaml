@@ -225,6 +225,14 @@ force_via:
     to: 302701
     via: [52.2036892, 21.0336465]
     comment: "116, 166, 503 and E-2 for Dolna 01 down the Belwederska busway, not the carriageway and back up from Chełmska"
+  - from: 302701
+    to: 302801
+    via: [52.1995848, 21.0373697]
+    comment: "116, 166, 503 and E-2 for Kostrzewskiego 01 down the Sobieskiego busway, not the carriageway; trams share this pair, so recheck them if the tram tracks are redrawn"
+  - from: 302702
+    to: 302602
+    via: [52.2036892, 21.0336465]
+    comment: "116, 166, 503 and E-2 for Spacerowa 02 up the Belwederska busway, not the carriageway from Chełmska"
   - from: 302801
     to: 303101
     via: [52.195081, 21.0417507]
@@ -243,8 +251,20 @@ force_via:
     comment: "116, 166, 503 and E-2 for Dolna 02 up the Sobieskiego busway, not a U-turn at Beethovena"
   - from: 302802
     to: 302704
-    via: [52.1984193, 21.0383774]
-    comment: "172 for Dolna 04 up the Sobieskiego busway, not a U-turn at Beethovena"
+    via: [52.2000746, 21.0370593]
+    comment: "172 for Dolna 04 up the Sobieskiego busway and off it by the slip road south of Dolna, not a U-turn at Beethovena"
+  - from: 303002
+    to: 302802
+    via: [52.1941721, 21.0428096]
+    comment: "116, 166 and 172 for Kostrzewskiego 02 onto the Sobieskiego busway by the slip road south of Beethovena, not at Beethovena"
+  - from: 303102
+    to: 302802
+    via: [52.1941721, 21.0428096]
+    comment: "E-2 for Kostrzewskiego 02 onto the Sobieskiego busway by the slip road south of Beethovena, not at Beethovena"
+  - from: 309502
+    to: 302802
+    via: [52.1941721, 21.0428096]
+    comment: "503 for Kostrzewskiego 02 onto the Sobieskiego busway by the slip road south of Beethovena, not at Beethovena"
   - from: 326771
     to: 324502
     via: [52.1712457, 21.0045415]
