@@ -119,10 +119,6 @@ force_via:
     to: 171501
     via: [52.323471, 21.219126]
     comment: "L26 for Kobyłka Krasickiego 01 along Długa and up Bohaterów Ossowa, not reversing at Ks. Skorupki 02"
-  - from: 164951
-    to: 165051
-    via: [52.3549759, 21.1776207]
-    comment: "L27, L44 for Kobyłka Ziemowita 51 via the S8 service road and Ziemowita (Chrobrego works diversion), not reversing at the stop"
   - from: 165052
     to: 164952
     via: [52.3549759, 21.1776207]
