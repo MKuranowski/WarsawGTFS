@@ -91,10 +91,6 @@ force_via:
     to: 131702
     via: [52.34811, 20.941745]
     comment: "211/900 for Dąbrówka Wiślana 02 round the turning loop via Mikołaja Trąby, not reversing at 02"
-  - from: 139601
-    to: 175601
-    via: [52.3368843, 21.2384961]
-    comment: "L38 for Wołomin Partyzantów - Szkoła 01 via Wiejska and Brzozowa, not via Lipińska and Sikorskiego"
   - from: 142202
     to: 131702
     via: [52.34811, 20.941745]
@@ -147,10 +143,6 @@ force_via:
     to: 175701
     via: [52.3340971, 21.2427242]
     comment: "L38 for Wołomin Gryczana 01 down Legionów and along Gryczana, not reversing at Partyzantów - Szkoła 01 and round by Partyzantów and Sikorskiego"
-  - from: 175652
-    to: 175502
-    via: [52.3368843, 21.2384961]
-    comment: "L38 for Wołomin Lipińska 02 via Brzozowa and Wiejska, not via Sikorskiego and back along Lipińska"
   - from: 177202
     to: 167502
     via: [52.366465, 21.283188]
