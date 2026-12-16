@@ -159,18 +159,10 @@ force_via:
     to: 167502
     via: [52.366465, 21.283188]
     comment: "L36 for Lipinki Wiosenna 02 via Kolejowa, Willowa, Parkowa and up Wiosenna, not reversing at PKP Zagościniec 02 and in Wiosenna"
-  - from: 179601
-    to: 199701
-    via: [52.409237, 20.7844005]
-    comment: "L-7, L41 for Suchocin Wiklinowa 01 through the whole bus bay from its west end, not reversing into it from the east"
   - from: 181002
     to: 181102
     via: [52.453792, 20.9550041]
     comment: "L10, L11, L-9 for Wieliszew Willowa 02 up Słoneczna, not back along Modlińska and Krótka"
-  - from: 181302
-    to: 181401
-    via: [52.4710823, 20.9495042]
-    comment: "L10, L11 for Wieliszew Wodociąg Płn. 01 round the loop at the end of Przedpełskiego and down the bus bay, not reversing at the stop"
   - from: 181402
     to: 181501
     via: [52.4782891, 20.9467221]
@@ -337,18 +329,6 @@ force_via:
     to: 337302
     via: [52.02445, 21.1194478]
     comment: "L28 for Solec 02 on along Szkolna and up Graniczna, not reversing at Baniocha - Szkoła 02"
-  - from: 361701
-    to: 332701
-    via: [52.0472116, 20.9018831]
-    comment: "L-5 for Cm. Południowy - Brama Płd. 01 round the Mieszkowo turning loop, not reversing at Mieszkowo 01"
-  - from: 361701
-    to: 332703
-    via: [52.0472116, 20.9018831]
-    comment: "L-1 for Cm. Południowy - Brama Płd. 03 round the Mieszkowo turning loop, not reversing at Mieszkowo 01"
-  - from: 361701
-    to: 361202
-    via: [52.0472116, 20.9018831]
-    comment: "L-1/L-5 for Antoninów Św. Antoniego 02 round the Mieszkowo turning loop, not reversing at Mieszkowo 01"
   - from: 372402
     to: 322301
     via: [52.0813598, 21.0979863]
